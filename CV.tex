@@ -136,8 +136,8 @@
         \LenToUnit{\paperwidth-2 cm-0.2 cm+0.05cm},
         \LenToUnit{\paperheight-1.0 cm}
     ){\vtop{{\null}\makebox[0pt][c]{
-        \small\color{gray}\textit{Last updated in Oct. 2026}
-        \hspace{\widthof{Last updated in Oct. 2026}}
+        \small\color{gray}\textit{Last updated in Nov. 2026}
+        \hspace{\widthof{Last updated in Nov. 2026}}
     }}}%
   }%
 }%
@@ -146,8 +146,10 @@
 \let\hrefWithoutArrow\href
 
 % new command for external links:
-\renewcommand{\href}[2]{\hrefWithoutArrow{#1}{\ifthenelse{\equal{#2}{}}{ }{#2 }\raisebox{.15ex}{\footnotesize \faExternalLink*}}}
+\renewcommand{\href}[2]{\hrefWithoutArrow{#1}{\ifthenelse{\equal{#2}{}}{ }{#2~}\raisebox{.15ex}{\footnotesize \faExternalLink*}}}
 
+
+\setlength{\emergencystretch}{3em}
 
 \begin{document}
     \newcommand{\AND}{\unskip
@@ -161,7 +163,7 @@
     \begin{header}
         \textbf{\fontsize{24 pt}{24 pt}\selectfont Bo Shao}
 
-        \vspace{0.5 cm}
+        \vspace{0.6 cm}
         
        % 第二行开始
 \mbox{
@@ -234,6 +236,7 @@
 \begin{onecolentry}
     \begin{highlights}
         \item GPA: 4.0/4.0
+        \item Coursework: Computer Vision, Generative and Agentic AI, Neural Networks and Deep Learning, Optimization for Machine Learning, Fundamentals of Additive Manufacturing.
     \end{highlights}
 \end{onecolentry}
 
@@ -268,43 +271,37 @@
 \vspace{0.10 cm}
 \begin{onecolentry}
     \begin{highlights}
-        \item GPA: 3.53/4.0 (\textit{\textbf{Top 10\%}}).
+        \item GPA: 3.53/4.0 (\textit{\textbf{Top 5\%}}).
         \item Coursework: Statistics, System Simulation, Operations Research, Traffic Engineering, Supply Chain Management.
     \end{highlights}
 \end{onecolentry}
 
 
 
+\section{Project \& Research Experience}
+\begin{twocolentry}{
+    \textit{Jan. 2026 – Present}
 
-\section{Publications}
+    \vspace{0.10 cm}
+    \textit{Raleigh, US}
+}
+    \textbf{SCOPE: Supply Chains Optimized for Personal Experience}
 
-\vspace{0.13 cm}
+    \vspace{0.15 cm}
+    \textit{Advisor: \hrefWithoutArrow{https://ise.ncsu.edu/people/lhajiba/}{Dr. Leila Hajibabai}.}
+\end{twocolentry}
 
+\vspace{0.10 cm}
 \begin{onecolentry}
     \begin{highlights}
         \setlength{\itemsep}{0.1cm}
-
-        \item Chong Ye, Jingying Wang, \textbf{Bo Shao}, Wenting Cao \& Shijun Chen. (2026). The Evolving Global Electric Vehicle Trade Ecosystem: Network Structure and Trade Network Resilience. \textit{World Electric Vehicle Journal}, 17(10), 544. \href{https://doi.org/10.3390/wevj17100544}{DOI:10.3390/wevj17100544}.
-
-        \item Xinnan Yang, \textbf{Bo Shao}, Tianchong Chen, Hongyue Tian \& Chong Ye. (2026). Balancing Speed and Quality: Dynamic Multitask Contracting in Demand-Responsive Manufacturing Supply Chains. \textit{Journal of Engineering Science \& Technology Review}, 19(4), 119--129. \href{https://doi.org/10.25103/jestr.194.13}{DOI:10.25103/jestr.194.13}.
-
-        \item \textbf{Bo Shao} \& Ling Zhang. (2026). Beyond Prediction: AI Agents in the Next Era of Environmental Early Warning. \textit{Integrated Environmental Assessment and Management}, 22(4), 1338--1340. \href{https://doi.org/10.1093/inteam/vjag077}{DOI:10.1093/inteam/vjag077}. \mbox{\hrefWithoutArrow{https://boshao321.github.io/files/2026_IEAM_Beyond_Prediction_Shao.pdf}{\color{purple}{\footnotesize\faLink}\hspace*{0.1cm}[PDF]}}
-
-        \item \textbf{Bo Shao}, Xiaoli Su, Xin Li \& Xingxuan Zhuo. (2025). Mixed-Frequency Data-Driven Forecasting Port Throughput: A Novel Attention-DeepAR-MIDAS Model. \textit{International Journal of Shipping and Transport Logistics}, 20(3), 338--358. \href{https://www.inderscienceonline.com/doi/abs/10.1504/IJSTL.2025.147408}{DOI:10.1504/IJSTL.2025.147408}. \mbox{\hrefWithoutArrow{https://www.researchgate.net/publication/382871813_Mixed-frequency_data-driven_forecasting_port_throughput_A_novel_attention-DeepAR-MIDAS_model}{\color{purple}{\footnotesize\faLink}\hspace*{0.1cm}[PDF]}}
-
-        \item Xiaoli Su, Lijun Zeng, \textbf{Bo Shao} \& Binlong Lin. (2025). Data-Driven Optimization for Production Planning with Multiple Demand Features. \textit{Kybernetes}, 54(1), 110--133. \href{https://doi.org/10.1108/K-04-2023-0690}{DOI:10.1108/K-04-2023-0690}. \mbox{\hrefWithoutArrow{https://www.researchgate.net/publication/374662158_Data-driven_optimization_for_production_planning_with_multiple_demand_features}{\color{purple}{\footnotesize\faLink}\hspace*{0.1cm}[PDF]}}
-
-        \item Xin Li, Yongshi Hu, Xiaoli Su \& \textbf{Bo Shao}. (2023). A Data-Driven Newsvendor Problem with Shifting Demand: A Deep Autoregressive Model with Attention Mechanism. \textit{Journal of Engineering Science \& Technology Review}, 16(3), 74--83. \href{https://doi.org/10.25103/jestr.163.10}{DOI:10.25103/jestr.163.10}.
-
-        \item Jianping Zheng \& \textbf{Bo Shao}. (2022). Throughput Properties and Clustering Analysis of Coastal Ports in Mainland China: An Analysis Method by Time Series Complex Network. \textit{DYNA-Ingeniería e Industria}, 97(4), 398--405. \href{https://doi.org/10.6036/10537}{DOI:10.6036/10537}. \mbox{\hrefWithoutArrow{https://www.researchgate.net/publication/361719434_THROUGHPUT_PROPERTIES_AND_CLUSTERING_ANALYSIS_OF_COASTAL_PORTS_IN_MAINLAND_CHINA_AN_ANALYSIS_METHOD_BY_TIME_SERIES_COMPLEX_NETWORK}{\color{purple}{\footnotesize\faLink}\hspace*{0.1cm}[PDF]}}
-
+        \item Contributing to a research program that redesigns logistics around household level behavioral forecasting, preference aware optimization, and multi-agent delivery coordination.
+        \item Conducted a systematic literature review on individualized forecasting for proactive fulfillment (Aim 1), coding more than 100 primary studies by information mechanism, forecast granularity, decision integration, and action timing.
+        \item Developing \textit{Ask Before You Ship: Household Questions, Language Model Readers, and Proactive Delivery Routing} for the 2027 IISE Annual Conference.
     \end{highlights}
 \end{onecolentry}
 
-
-
-    
-\section{Project \& Research Experience}
+\vspace{0.13 cm}
 
 \vspace{0.13 cm}
 
@@ -313,7 +310,7 @@
 }
     \textbf{Data-Driven Modeling and Optimization for Production and Operations Systems}
 
-    \vspace{0.10 cm}
+    \vspace{0.15 cm}
     \textit{Advisors: \hrefWithoutArrow{https://scholar.google.com/citations?user=0yP6wKUAAAAJ&hl=en&oi=ao}{Prof. Chenghu Yang} (Fuzhou, CN) \textit{and} \hrefWithoutArrow{https://research.monash.edu/en/persons/xin-ma}{Prof. Xin Ma} (Melbourne, AU).}
 \end{twocolentry}
 
@@ -329,6 +326,7 @@
     \end{highlights}
 \end{onecolentry}
 
+\vspace{0.13 cm}
 \vspace{0.13 cm}
 
 \begin{twocolentry}{
@@ -378,6 +376,44 @@
         \item \textbf{Outcome}: Published two academic papers in peer-reviewed journals.
     \end{highlights}
 \end{onecolentry}
+
+
+
+
+
+\section{Publications}
+
+\vspace{0.13 cm}
+
+\begin{onecolentry}
+    \begin{highlights}
+        \setlength{\itemsep}{0.1cm}
+
+        \item \textbf{Bo Shao}, Lingrong Gu, Yinan Shao, Yue Song \& Tianchong Chen. (2026). Digital Transformation and Manufacturing Servitization under Commoditization. \textit{DYNA-Ingeniería e Industria}, 101(6), 607--613. \href{https://doi.org/10.52152/D11709}{DOI:10.52152/D11709}.
+
+        \item Lingrong Gu, \textbf{Bo Shao} \& Juanjuan Wu. (2026). When Prediction Is Not Enough: Why Environmental Decision Making Still Needs Models. \textit{Integrated Environmental Assessment and Management}, 22(6), 2099--2100. \href{https://doi.org/10.1093/inteam/vjag143}{DOI:10.1093/inteam/vjag143}.
+
+        \item Chong Ye, Jingying Wang, \textbf{Bo Shao}, Wenting Cao \& Shijun Chen. (2026). The Evolving Global Electric Vehicle Trade Ecosystem: Network Structure and Trade Network Resilience. \textit{World Electric Vehicle Journal}, 17(10), 544. \href{https://doi.org/10.3390/wevj17100544}{DOI:10.3390/wevj17100544}.
+
+        \item Xinnan Yang, \textbf{Bo Shao}, Tianchong Chen, Hongyue Tian \& Chong Ye. (2026). Balancing Speed and Quality: Dynamic Multitask Contracting in Demand-Responsive Manufacturing Supply Chains. \textit{Journal of Engineering Science \& Technology Review}, 19(4), 119--129. \href{https://doi.org/10.25103/jestr.194.13}{DOI:10.25103/jestr.194.13}.
+
+        \item \textbf{Bo Shao} \& Ling Zhang. (2026). Beyond Prediction: AI Agents in the Next Era of Environmental Early Warning. \textit{Integrated Environmental Assessment and Management}, 22(4), 1338--1340. \href{https://doi.org/10.1093/inteam/vjag077}{DOI:10.1093/inteam/vjag077}.
+
+        \item \textbf{Bo Shao}, Xiaoli Su, Xin Li \& Xingxuan Zhuo. (2025). Mixed-Frequency Data-Driven Forecasting Port Throughput: A Novel Attention-DeepAR-MIDAS Model. \textit{International Journal of Shipping and Transport Logistics}, 20(3), 338--358. \href{https://www.inderscienceonline.com/doi/abs/10.1504/IJSTL.2025.147408}{DOI:10.1504/IJSTL.2025.147408}.
+
+        \item Xiaoli Su, Lijun Zeng, \textbf{Bo Shao} \& Binlong Lin. (2025). Data-Driven Optimization for Production Planning with Multiple Demand Features. \textit{Kybernetes}, 54(1), 110--133. \href{https://doi.org/10.1108/K-04-2023-0690}{DOI:10.1108/K-04-2023-0690}.
+
+        \item Xin Li, Yongshi Hu, Xiaoli Su \& \textbf{Bo Shao}. (2023). A Data-Driven Newsvendor Problem with Shifting Demand: A Deep Autoregressive Model with Attention Mechanism. \textit{Journal of Engineering Science \& Technology Review}, 16(3), 74--83. \href{https://doi.org/10.25103/jestr.163.10}{DOI:10.25103/jestr.163.10}.
+
+        \item Jianping Zheng \& \textbf{Bo Shao}. (2022). Throughput Properties and Clustering Analysis of Coastal Ports in Mainland China: An Analysis Method by Time Series Complex Network. \textit{DYNA-Ingeniería e Industria}, 97(4), 398--405. \href{https://doi.org/10.6036/10537}{DOI:10.6036/10537}.
+
+    \end{highlights}
+\end{onecolentry}
+
+
+
+    
+
 
 
 \section{Working \& Teaching Experience}
@@ -495,6 +531,12 @@
 
 \begin{onecolentry}
     \textbf{Certificates:} Lean Six Sigma Green Belt (AIGPE, 2024); Chinese Certified Professional Logistician (CPL).
+\end{onecolentry}
+
+\vspace{0.10 cm}
+
+\begin{onecolentry}
+    \textbf{Professional Memberships:} Institute of Industrial and Systems Engineers (IISE); Institute for Operations Research and the Management Sciences (INFORMS).
 \end{onecolentry}
 
 \vspace{0.10 cm}
